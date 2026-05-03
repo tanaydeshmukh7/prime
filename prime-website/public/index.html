@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRIME Energy | Fuel Your Ambition</title>
+    <meta
+      name="description"
+      content="Experience the ultimate boost with PRIME Energy. Fuel your ambition with bold flavors and hydration."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Favicon Placeholder -->
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <h1 class="glitch" data-text="PRIME">PRIME</h1>
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">PRIME</a>
+        <div class="mobile-menu-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#flavor-01">Orange Kream</a></li>
+          <li><a href="#flavor-02">Snowball Slushy</a></li>
+          <li><a href="#flavor-03">KSI Nightmare</a></li>
+          <li><a href="#flavor-04">Sournova</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#footer" class="btn-nav">Shop All</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-background"></div>
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+        <h1 class="glitch-hero" data-text="FUEL YOUR AMBITION">
+          FUEL YOUR AMBITION
+        </h1>
+        <p class="hero-subtitle">
+          The ultimate energy boost for peak performance.
+        </p>
+        <div class="hero-buttons">
+          <a href="#flavor-01" class="btn btn-primary">Explore Flavors</a>
+          <a href="#about" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+        <div class="arrow-scroll">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavor 01: Orange Kream -->
+    <section id="flavor-01" class="flavor-section orange-kream">
+      <div class="bg-media">
+        <!-- Video placeholder - ideally use actual video files here -->
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="images/orange-poster.jpg"
+          class="bg-video"
+        >
+          <source src="videos/orange-kream.mp4" type="video/mp4" />
+          <!-- Fallback to color if video missing -->
+        </video>
+        <div class="overlay"></div>
+      </div>
+      <div class="flavor-content container">
+        <span class="flavor-number" data-aos="fade-right">01</span>
+        <div class="text-content" data-aos="fade-left">
+          <h2 class="flavor-title">ORANGE KREAM</h2>
+          <p class="flavor-desc">
+            Creamy citrus explosion that melts your senses.
+          </p>
+          <ul class="flavor-features">
+            <li><span class="icon">⚡</span> 200mg Caffeine</li>
+            <li><span class="icon">💧</span> Hydration+</li>
+            <li><span class="icon">🍊</span> Real Citrus</li>
+          </ul>
+          <a href="#" class="btn btn-flavor"
+            >Buy Now <span class="arrow">→</span></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavor 02: Snowball Slushy -->
+    <section id="flavor-02" class="flavor-section snowball-slushy">
+      <div class="bg-media">
+        <video autoplay muted loop playsinline class="bg-video">
+          <source src="videos/snowball-slushy.mp4" type="video/mp4" />
+        </video>
+        <div class="overlay"></div>
+      </div>
+      <div class="flavor-content container left-align">
+        <span class="flavor-number" data-aos="fade-left">02</span>
+        <div class="text-content" data-aos="fade-right">
+          <h2 class="flavor-title">SNOWBALL SLUSHY</h2>
+          <p class="flavor-desc">
+            Icy cool refreshment for the hottest moments.
+          </p>
+          <ul class="flavor-features">
+            <li><span class="icon">❄️</span> Arctic Blast</li>
+            <li><span class="icon">⚡</span> 200mg Caffeine</li>
+            <li><span class="icon">🧊</span> Icy Fresh</li>
+          </ul>
+          <a href="#" class="btn btn-flavor"
+            >Buy Now <span class="arrow">→</span></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavor 03: KSI The Nightmare -->
+    <section id="flavor-03" class="flavor-section ksi-nightmare">
+      <div class="bg-media">
+        <video autoplay muted loop playsinline class="bg-video">
+          <source src="videos/ksi-nightmare.mp4" type="video/mp4" />
+        </video>
+        <div class="overlay"></div>
+      </div>
+      <div class="flavor-content container">
+        <span class="flavor-number" data-aos="fade-right">03</span>
+        <div class="text-content" data-aos="fade-left">
+          <h2 class="flavor-title">KSI THE NIGHTMARE</h2>
+          <p class="flavor-desc">Dark, mysterious, and powerful energy.</p>
+          <ul class="flavor-features">
+            <li><span class="icon">⚡</span> 200mg Caffeine</li>
+            <li><span class="icon">🥊</span> Bold Flavor</li>
+            <li><span class="icon">⭐</span> Limited Edition</li>
+          </ul>
+          <a href="#" class="btn btn-flavor"
+            >Buy Now <span class="arrow">→</span></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavor 04: Sournova -->
+    <section id="flavor-04" class="flavor-section sournova">
+      <div class="bg-media">
+        <video autoplay muted loop playsinline class="bg-video">
+          <source src="videos/sournova.mp4" type="video/mp4" />
+        </video>
+        <div class="overlay"></div>
+      </div>
+      <div class="flavor-content container left-align">
+        <span class="flavor-number" data-aos="fade-left">04</span>
+        <div class="text-content" data-aos="fade-right">
+          <h2 class="flavor-title">SOURNOVA</h2>
+          <p class="flavor-desc">
+            Electric sour citrus that shocks your system.
+          </p>
+          <ul class="flavor-features">
+            <li><span class="icon">🍋</span> Sour Explosion</li>
+            <li><span class="icon">⚡</span> 200mg Caffeine</li>
+            <li><span class="icon">⚡</span> Electrolytes</li>
+          </ul>
+          <a href="#" class="btn btn-flavor"
+            >Buy Now <span class="arrow">→</span></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container" data-aos="fade-up">
+        <h2>ABOUT PRIME</h2>
+        <p class="brand-story">
+          PRIME was developed to fill the void where great taste meets function.
+          With bold, thirst-quenching flavors to help you refresh, replenish,
+          and refuel, PRIME is the perfect boost for any endeavor. We're proud
+          to bring you the best energy drink on the market.
+        </p>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <h3>Zero Sugar</h3>
+            <p>Great taste without the crash.</p>
+          </div>
+          <div class="benefit-card">
+            <h3>200mg Caffeine</h3>
+            <p>Optimal energy for performance.</p>
+          </div>
+          <div class="benefit-card">
+            <h3>Electrolytes</h3>
+            <p>Key nutrients for hydration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="footer-content container">
+        <div class="footer-logo">
+          <h2>PRIME</h2>
+        </div>
+        <div class="footer-links">
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="YouTube">YouTube</a>
+            <a href="#" aria-label="TikTok">TikTok</a>
+          </div>
+          <div class="legal-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+        <div class="copyright">
+          &copy; 2024 Prime Energy. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
